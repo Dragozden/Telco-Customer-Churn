@@ -21,19 +21,20 @@ The final **Logistic Regression** model achieved:
 ## Project Structure
 - `WA_Fn-UseC_-Telco-Customer-Churn.csv`: Raw dataset.
 - `01_Business_Insights_and_Model_Evaluation.ipynb`: Interactive EDA and visual model evaluation.
-- `train.py`: Production-grade script for model training and serialization.
+- `train.py`: Script for model training and serialization.
 - `requirements.txt`: Project dependencies.
-- `churn_logisticregression_pipeline.pkl`: Serialized production-ready pipeline.
+- `churn_logisticregression_pipeline.pkl`: Serialized trained pipeline.
 
-## Installation & Usage
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/YourNickname/telco-customer-churn-prediction.git](https://github.com/YourNickname/telco-customer-churn-prediction.git)
-2.Install dependencies:
-    ```
-    pip install -r requirements.txt
-    ```
-3.Run the training pipeline:
-    ```
-    python train.py
-    ```
+## Installation & usage
+
+```bash
+git clone https://github.com/Dragozden/Telco-Customer-Churn.git
+cd Telco-Customer-Churn
+python -m venv .venv
+# Windows PowerShell: .\.venv\Scripts\Activate.ps1
+# Linux/macOS: source .venv/bin/activate
+python -m pip install -r requirements.txt
+python train.py
+```
+
+The notebook provides exploratory analysis and model evaluation. The training script is the reproducible entry point; this repository is a portfolio demonstration, not a deployed production service.
